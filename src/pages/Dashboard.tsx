@@ -2,7 +2,8 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import {
   Brain, Heart, Shield, TrendingUp, Activity, Smile,
-  ArrowUpRight, ArrowDownRight, Zap, Clock
+  ArrowUpRight, ArrowDownRight, Zap, Clock, Layers,
+  ScanFace, Film
 } from 'lucide-react';
 import {
   PieChart, Pie, Cell, ResponsiveContainer,
@@ -174,9 +175,9 @@ export default function Dashboard() {
           <h3 className="font-semibold text-gray-900 dark:text-white mb-4">Quick Actions</h3>
           <div className="grid grid-cols-2 gap-3">
             {[
-              { label: 'New Analysis', icon: Brain, color: 'gradient-primary' },
-              { label: 'Voice Input', icon: Activity, color: 'gradient-accent' },
-              { label: 'View Reports', icon: TrendingUp, color: 'gradient-success' },
+              { label: 'Multimodal Analysis', icon: Layers, color: 'gradient-primary' },
+              { label: 'Facial Expression', icon: ScanFace, color: 'gradient-accent' },
+              { label: 'Video Analysis', icon: Film, color: 'gradient-success' },
               { label: 'AI Insights', icon: Zap, color: 'gradient-warning' },
             ].map((action, i) => {
               const Icon = action.icon;

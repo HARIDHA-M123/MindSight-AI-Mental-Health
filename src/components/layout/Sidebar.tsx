@@ -3,15 +3,20 @@ import { motion, AnimatePresence } from 'framer-motion';
 import {
   LayoutDashboard, Brain, Mic, Search, AlertTriangle,
   Clock, Lightbulb, Sparkles, FileText, Settings,
-  ChevronLeft, ChevronRight, Activity, X, List, Mail
+  ChevronLeft, ChevronRight, Activity, X, List, Mail,
+  ScanFace, Film, Layers, ClipboardList
 } from 'lucide-react';
 import { useState } from 'react';
 
 const navItems = [
   { path: '/', label: 'Dashboard', icon: LayoutDashboard },
-  { path: '/emotion-detection', label: 'Emotion Detection', icon: Brain },
-  { path: '/voice-detection', label: 'Voice Emotion Detection', icon: Mic },
+  { path: '/multimodal', label: 'Multimodal Detection', icon: Layers },
+  { path: '/emotion-detection', label: 'Text Emotion', icon: Brain },
+  { path: '/voice-detection', label: 'Voice Emotion', icon: Mic },
+  { path: '/facial-detection', label: 'Facial Expression', icon: ScanFace },
+  { path: '/video-detection', label: 'Video Analysis', icon: Film },
   { path: '/cause-detection', label: 'Cause Detection', icon: Search },
+  { path: '/assessment', label: 'Health Assessment', icon: ClipboardList },
   { path: '/risk-assessment', label: 'Risk Assessment', icon: AlertTriangle },
   { path: '/timeline', label: 'Emotion Timeline', icon: Clock },
   { path: '/recommendations', label: 'Recommendations', icon: Lightbulb },
